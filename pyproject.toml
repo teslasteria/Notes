@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "notes"
+version = "0.1.0"
+description = "PyQt6 notes application"
+authors = ["many <you@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+PyQt6 = "^6.7.0"
+
+[tool.poetry.group.dev.dependencies]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
